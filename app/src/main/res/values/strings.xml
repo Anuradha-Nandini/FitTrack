@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitTrack</string>
+    <string name="reminder_channel_name">FitTrack Reminders</string>
+    <string name="reminder_channel_desc">Optional local reminders to log workouts and meals</string>
+</resources>

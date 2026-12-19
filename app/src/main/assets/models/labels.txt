@@ -1,0 +1,17 @@
+Apple
+Banana
+Boiled Egg
+Bread (Whole Wheat)
+Brown Rice (Cooked)
+Chapati / Roti
+Chicken Breast (Cooked)
+Dal / Lentil Soup
+Idli
+Oatmeal (Cooked)
+Orange
+Paneer
+Pasta (Cooked)
+Pizza
+Salad (Mixed Greens)
+White Rice (Cooked)
+Yogurt (Plain)
